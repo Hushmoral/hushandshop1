@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/success", "destination": "/thank-you.html" },
+    { "source": "/thank-you", "destination": "/thank-you.html" },
+    { "source": "/cancel", "destination": "/cancel.html" }
+  ]
+}
